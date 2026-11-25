@@ -1,7 +1,7 @@
 # AI-Driven Fault Detection and Classification in Transmission Grids
 
 **Service:** AI-Driven Fault Detection and Classification in Transmission Grids  
-**Author:** ELES  
+**Author:** COMS  
 **TEF:** TEF TSO – Slovenia  
 **End User:** ELES  
 **Version:** 1.0  
